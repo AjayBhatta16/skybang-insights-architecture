@@ -1,6 +1,13 @@
 {
     "$schema": "http://json-schema.org/draft-04/schema#",
     "type": "object",
+    "definitions": {
+        "confidenceInterval": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1
+        }
+    },
     "properties": {
         "matchupId": {
             "type": "string",
@@ -31,6 +38,10 @@
             "type": "string",
             "description": "The projected winner of the matchup (either 'home' or 'away')"
         },
+        "projectionConfidence": {
+            "$ref": "#/definitions/confidenceInterval",
+            "description": "The confidence level of the projection for the matchup"
+        },
         "projectionCorrect": {
             "type": "boolean",
             "description": "Whether the projection for the matchup was correct"
@@ -43,7 +54,8 @@
         "homeTeamId",
         "awayTeamCode",
         "homeTeamCode",
-        "projectedWinner"
+        "projectedWinner",
+        "projectionConfidence"
     ],
     "$example": {
         "matchupId": "2026_01_NYG_DAL",
@@ -53,6 +65,7 @@
         "awayTeamCode": "NYG",
         "homeTeamCode": "DAL",
         "projectedWinner": "home",
+        "projectionConfidence": 0.75,
         "projectionCorrect": true
     }
 }

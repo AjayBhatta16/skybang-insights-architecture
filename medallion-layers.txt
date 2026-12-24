@@ -1,0 +1,15 @@
+Gold Layer:
+- Matchups: pfpg_diff, papg_diff, rest_days_diff, dom_rank_diff_point, injury_diff_starters_out
+    + matchup schema fields
+
+Silver Layer:
+- Injuries 
+- Dominance Scores
+
+Bronze Layer (Raw NFLVerse data):
+- Matchups
+- Teams
+- Players
+- Injuries
+- Depth Charts
+- Snap Counts
